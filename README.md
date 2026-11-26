@@ -3,14 +3,14 @@
 **Data Tsar · Builder by Craft · Entrepreneur by Instinct**<br>
 I ship platforms that make AI inevitable.
 
-I'm a Principal Product Manager who still writes code. By day I lead the Data Platform and GenAI work at [G-P](https://www.g-p.com). By night I build agent-native tools that turn ideas into working software, fast.
+I'm a Group Product Manager who still writes code. By day I build the data and AI product layer at [Alethea](https://alethea.com), turning its narrative intelligence into MCP and API capabilities. By night I build agent-native tools that turn ideas into working software, fast.
 
 ---
 
 ### 🧠 What I work on
 
 - **Data platforms that AI can actually use.** Lakehouse architecture, governance, and self-serve analytics so every team gets clean, trusted data.
-- **GenAI products that ship.** Retrieval, evaluation, and the data layer underneath AI assistants in regulated domains like HR and compliance.
+- **GenAI products that ship.** Retrieval, evaluation, and the data layer underneath AI products that detect and make sense of online narratives and risk.
 - **Agent-native developer tooling.** Spec-driven workflows, Claude Code plugins, and MCP servers that let small teams move like big ones.
 - **0 to 1.** I've co-founded, incubated, and launched products from a blank page more than once.
 
