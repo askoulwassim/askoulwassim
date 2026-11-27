@@ -19,6 +19,7 @@ I'm a Group Product Manager who still writes code. By day I build the data and A
 | Project | What it is |
 | --- | --- |
 | [**perfect-placement**](https://github.com/askoulwassim/perfect-placement) | Your job search, run by your agents, on your machine. A local-first, open-source agent toolkit that finds roles, scores fit, tailors materials, and drafts outreach. It never sends or submits without you. |
+| [**bousleh**](https://github.com/askoulwassim/bousleh) | A compass for product leaders, built on Claude. One local engine files what you say, keeps every scope from strategy to this week's commitments, and watches your market, with a Home you can install as a Mac app. Your data never leaves your machine. |
 | **Specdr** | An open-core, spec-driven development framework built on Claude Code. Idea to working POC to production pipeline, with humans deciding and agents carrying. |
 | **RIP'D** | A trading card game companion that uses computer vision and AI for collectors. |
 | [**AI Anvil**](http://aianvil.co/) | My home for experiments and writing on making AI practical and accessible. |
